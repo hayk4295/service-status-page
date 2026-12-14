@@ -1,0 +1,16 @@
+{
+  "title": "Demo Services",
+  "services": [
+    {"name": "Customer dashboard", "status": "operational"},
+    {"name": "Order lookup", "status": "degraded"},
+    {"name": "Report export", "status": "maintenance"}
+  ],
+  "incidents": [
+    {"title": "Order lookup latency", "status": "monitoring",
+     "started_at": "2026-12-01T08:30:00Z", "updated_at": "2026-12-01T09:15:00Z",
+     "summary": "A sample slow response was reported. Check latency after the simulated fix."},
+    {"title": "Scheduled export update", "status": "resolved",
+     "started_at": "2026-11-30T10:00:00Z",
+     "summary": "Scheduled update completed in this fictional incident."}
+  ]
+}
